@@ -84,8 +84,8 @@ Open to QA Automation / SDET / Quality Lead roles and collaborations.
 | Highlight | Details |
 |---|---|
 | **Frameworks** | 12 test automation frameworks: Playwright, Cypress, Selenium (Java, Python, .NET), Appium, REST Assured, Postman, JMeter, k6 |
-| **Documented test cases** | **500+**, each with ID, priority, type, steps and expected result |
-| **Every repo has** | Standard test case docs · master CSV · docs-to-code traceability check · README with real numbers · CI |
+| **Documented test cases** | **450+ unique**, each with ID, priority, type, steps and expected result |
+| **Every test framework repo has** | Standard test case docs · master CSV · docs-to-code traceability check · README with real numbers · CI |
 | **Reports** | Module-wise HTML + CSV of real runs, named with date and time, committed in the repo: `reports/<module>/<Module> test <DD-MM-YYYY>_<HH-mm-ss>.html` |
 
 ---
